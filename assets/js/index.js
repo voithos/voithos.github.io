@@ -3,6 +3,7 @@ import {WEBGL} from 'three/examples/jsm/WebGL.js';
 
 import {maybeCloseArtLightbox, maybeInitArtLightbox} from './art.js';
 import {maybeInitCodeCopy} from './codecopy.js';
+import {maybeInitMath} from './math.js';
 import {maybeInitProjectGrid} from './projects.js';
 
 class ShaderBackdrop {
@@ -411,6 +412,7 @@ void main() {
 function initInjectedPageContent() {
   maybeInitArtLightbox();
   maybeInitCodeCopy();
+  maybeInitMath();
   maybeInitProjectGrid();
 }
 
