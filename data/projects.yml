@@ -1,3 +1,14 @@
+- name:     Loose Screw
+  date:     2026-10-19
+  class:    project-loose-screw
+  img:      loose-screw.png
+  url:      https://levilindsey.itch.io/loose-screw
+  code_url: https://github.com/levilindsey/ld60/
+  desc: >
+    A point-and-click repair puzzle game made for
+    [Ludum Dare 60](https://ldjam.com/events/ludum-dare/60/loose-screw).
+    Repair old stuff, and don't lose your screws!
+
 - name:     Godot Precomputed Atmosphere
   date:     2025-06-15
   class:    project-godot-precomputed-atmosphere
